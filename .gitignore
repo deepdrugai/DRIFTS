@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Generated outputs
+outputs/
+cover_curved_final_analysis/
+cover_curved_umap_em_results/
+analysis/
+pipeline_results/
+evaluation_results/
+test_results/
+plots/
+plots_*/
+results_*/
+*_results/
+*_results_all/
+cascade_test_results.npz
+/*.png
+/*.pdf
